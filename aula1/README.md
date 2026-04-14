@@ -7,9 +7,9 @@
     4. O software deve ter cadastro de lojas
     5. O software deve ter cadastro de entregadores
     6. O software deve permitir o rastreamento pelo usuário do seu pedido
-    7. Deve ser possível cancelar o pedido pelo usuário
-    8. Usuário não pode realizar pedidos com a loja fechada
-    9. Validação de id único de loja, usuário e entregador
+    7. O software deve permitir cancelar o pedido pelo usuário
+    8. O software deve bloquear automaticemnte para que o usuário não possa realizar pedidos com a loja fechada
+    9. O software deve ter uma validação de id único de loja, usuário e entregador
     10. O software deve permitir que o usuário adicione e remova itens do carrinho antes de finalizar o pedido
     11. O software deve permitir que o usuário visualize o histórico de pedidos realizados
     12. O software deve permitir que a loja aceite ou recuse pedidos
